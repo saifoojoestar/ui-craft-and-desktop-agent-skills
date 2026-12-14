@@ -24,7 +24,7 @@ A curated collection of **8 coding-agent skills** — packaged with their upstre
 Clone this repository and copy (or symlink) the folders inside `skills/` into your coding agent's skills directory:
 
 ```bash
-git clone https://github.com/e2store/ui-craft-and-desktop-agent-skills.git
+git clone https://github.com/saifoojoestar/ui-craft-and-desktop-agent-skills.git
 cd ui-craft-and-desktop-agent-skills
 
 # Universal Agent Skills directory (Codex, Cursor, Antigravity, etc.)
