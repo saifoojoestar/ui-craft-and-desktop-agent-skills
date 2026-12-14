@@ -1,0 +1,5 @@
+swarm_pane Built-in Skill Notice
+
+The `swarm_pane` skill is distributed as a built-in coordinator skill with
+Google Antigravity. Usage and redistribution are governed by the Google
+Antigravity Terms of Service and applicable Google software license terms.

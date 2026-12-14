@@ -1,0 +1,52 @@
+Multi-Source License & Attribution Notice
+=========================================
+
+This repository aggregates independent coding-agent skills together with their
+original upstream licenses and attribution notices.
+
+1. MIT-Licensed Skills
+   - skills/antislop, skills/antislop-ui, skills/antislop-human,
+     skills/antislop-layoutmobile, skills/antislop-copywriting
+     -> MIT License (Copyright (c) Miqdad Badjuber)
+        Full text: LICENSES/LICENSE-anti-slop-MIT.txt
+   - Adapted web-quality references in skills/antislop-ui & skills/antislop-human
+     -> MIT License (Copyright (c) 2026 Addy Osmani)
+        Full text: LICENSES/LICENSE-web-quality-skills-MIT.txt
+   - skills/taste-skill
+     -> MIT License (Copyright (c) Leon Lin)
+        Full text: LICENSES/LICENSE-taste-skill-MIT.txt
+   - skills/computer-use
+     -> MIT License (Copyright (c) 2026 ridelink0 & contributors)
+        Full text: LICENSES/LICENSE-computer-use-MIT.txt
+        Third-party notices: LICENSES/THIRD_PARTY_NOTICES-computer-use.md
+
+2. Built-in Tooling Reference Skill
+   - skills/swarm_pane
+     -> Distributed as a built-in coordinator skill with Google Antigravity.
+        Notice: LICENSES/NOTICE-swarm-pane.txt
+
+3. Repository Compilation & Documentation (README.md, AGENT_SKILLS_GUIDE.md)
+   Released under the MIT License below:
+
+-------------------------------------------------------------------------------
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this compilation and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notices and each upstream skill's permission notice in
+LICENSES/ and skills/*/ shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
